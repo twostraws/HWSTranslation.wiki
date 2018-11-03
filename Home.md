@@ -7,4 +7,4 @@ The main idea of this wiki is that everyone involved in the project add communit
 * Make a proposal for an idea opening an issue and wait for a reasonable amount of time for comments so the idea is approved and then add it to your wiki page.
 * Let us know on the Slack channel so we are aware of the updates, so also people joining can address some of their doubts.
 
-Translation to ES
+[Translation to ES](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-ES)
