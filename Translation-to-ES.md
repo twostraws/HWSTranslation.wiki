@@ -14,4 +14,5 @@ La idea de esta sencilla página es compartir ideas, procedimientos, guías y he
 * Las imágenes simplemente se copian del directorio en/ al es/ y se incluyen en el PR.
 
 Te esperamos en Slack: https://t.co/h5OnOyLCoR
+
 Canal Slack de traducción: #translation. 
