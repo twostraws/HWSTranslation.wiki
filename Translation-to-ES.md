@@ -10,6 +10,8 @@ La idea de esta sencilla página es compartir ideas, procedimientos, guías y he
 * Ofrece información sobre gramática y ortografía [Corrector Gramatical y Ortográfico](https://languagetool.org/es/)
 * El mejor diccionario de la lengua Española [Diccionario de la RAE](http://dle.rae.es)
 
+## Recomendaciones generales
+* Las imágenes simplemente se copian del directorio en/ al es/ y se incluyen en el PR.
 
 Te esperamos en Slack: https://t.co/h5OnOyLCoR
 Canal Slack de traducción: #translation. 
