@@ -8,3 +8,5 @@ The main idea of this wiki is that everyone involved in the project add communit
 * Let us know on the Slack channel so we are aware of the updates, so also people joining can address some of their doubts.
 
 [Translation to ES](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-ES)
+[Translation to DE](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-DE)
+[Translation to BG](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-BG)
