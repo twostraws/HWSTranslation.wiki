@@ -19,6 +19,20 @@
 
 Нека тук добавяме преводи на термини, с които често ще се сбъскваме. 
 
+- property = поле
+- type inference = автоматичен извод на тип
+- type safety = типова безопаснот
+- value types = стойностни типове
+- reference types = референтни типове
+- class inheritance = наследяване
+- subclass = наследник
+- superclass = базов клас/ родителски клас
+- ...
+
+Термини, които не превеждаме:
+- strings
+- playground (можеш също да използваш playground файл или playground програма ако контекстът изисква пояснение)
+- optionals
 - ...
 
 # Прогрес
@@ -38,11 +52,11 @@
 - ~9 (@myurieff)~
 - ~10 (@myurieff)~
 - ~11 (@myurieff)~
-- 12 
+- 12 (@nataliq)
 - ~13 (@myurieff)~
 - ~14 (@myurieff)~
 - ~15 (@myurieff)~
-- 16 (@nataliq)
+- ~16 (@nataliq)~
 - 17 
 - ~18 (@myurieff)~
 - ~19 (@myurieff)~
