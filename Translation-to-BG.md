@@ -32,8 +32,8 @@
 - ~3 (@myurieff)~
 - ~4 (@myurieff)~
 - ~5 (@myurieff)~
-- 6 (@nataliq)
-- 7 (@nataliq)   
+- ~6 (@nataliq)~
+- ~7 (@nataliq)~
 - ~8 (@myurieff)~
 - ~9 (@myurieff)~
 - ~10 (@myurieff)~
@@ -42,7 +42,7 @@
 - ~13 (@myurieff)~
 - ~14 (@myurieff)~
 - ~15 (@myurieff)~
-- 16
+- 16 (@nataliq)
 - 17 
 - ~18 (@myurieff)~
 - ~19 (@myurieff)~
