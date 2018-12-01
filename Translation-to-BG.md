@@ -57,6 +57,6 @@
 - ~14 (@myurieff)~
 - ~15 (@myurieff)~
 - ~16 (@nataliq)~
-- 17 
+- ~17 (@myurieff)~ 
 - ~18 (@myurieff)~
 - ~19 (@myurieff)~
