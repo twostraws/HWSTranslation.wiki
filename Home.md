@@ -12,3 +12,5 @@ The main idea of this wiki is that everyone involved in the project add communit
 [Translation to DE](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-DE)
 
 [Translation to BG](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-BG)
+
+[Translation to TR](https://github.com/twostraws/HWSTranslation/wiki/Translation-to-TR)
