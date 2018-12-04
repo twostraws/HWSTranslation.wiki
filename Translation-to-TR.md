@@ -23,10 +23,7 @@
 + Loop: döngü
 + Array: dizi, ama eğer veri tipi olarak kullanılıyorsa Array olarak kalıyor
 + While: While
-+ continue: continue
-+ break: break
-+ print(): print()
-+ Dictionary: sözlük, ama eğer veri tipi olarak kullanılıyorsa Array olarak kalıyor
++ Dictionary: sözlük, ama eğer veri tipi olarak kullanılıyorsa Dictionary olarak kalıyor
 + nil coalescing operator: nil değeri birleştirme operatörü
 + optional unwrapping: optional'ı açma
 + non-optional: optional olmayan (seçimli olmayan)
